@@ -1,0 +1,15 @@
+temp = 10 + 22
+DEVICE fan
+PRINT "--- System Monitoring Active ---"
+
+IF temp > 30 THEN
+    PRINT "High Temperature Detected!"
+    DEVICE fan
+ELSE
+    PRINT "Temperature is Normal."
+END
+
+WHILE temp > 30 THEN
+    PRINT "Cooling... resetting system."
+    temp = 25
+END
